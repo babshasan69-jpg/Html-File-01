@@ -79,3 +79,26 @@ nav {
     
     gap: 20px;
 }
+
+#Paragraph h1{
+    text-align: center;
+    color: blue;
+    padding: 10px;
+}
+
+#Paragraph p{
+    color: brown;
+    padding: 5px;
+}
+
+#Footer{
+    float: right;
+    display: flex;
+    margin-left: auto;
+}
+
+#Footer{
+    text-align: center;
+}
+
+
