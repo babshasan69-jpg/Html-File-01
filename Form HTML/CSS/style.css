@@ -1,0 +1,51 @@
+*{ 
+    margin: 0px;
+    padding: 0px;
+}
+
+#sidebar{
+    width: 10%;
+    height: 100vh;
+    background-color: blue;
+    float: left;
+}
+
+#Content{
+    width: 90%;
+    height: 100vh;
+    background-color: rgb(255, 131, 214); 
+    float: right;
+}
+iframe{
+    height: 100vh;
+    width: 100%;
+    border: none;
+}
+
+#sidebar ul a{
+    text-decoration: none;
+    color: aliceblue;
+}
+
+#sidebar ul{
+    padding: 10px;
+    display: inline;
+
+}
+
+#sidebar ul a:hover{
+    background-color: aquamarine;
+    color: blanchedalmond;
+    border-radius: 10px;
+    padding: 5px;
+    
+}
+
+#sidebar ul li{
+    padding: 10px;
+    
+}
+#sidebar ul, li a{
+    transition: 5s;
+}
+
