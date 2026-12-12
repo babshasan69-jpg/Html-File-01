@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+     <script>
+        let guesNumber=parseInt(Math.random()*10);
+
+        let chance=1
+        let flag= true
+
+        while(chance<=3){
+            let userInput=Number(prompt("Enter your guess number"));
+
+            if (guesNumber == userInput){
+                document.write("Congratulation you win");
+                flag=false;
+                break;
+
+            }
+chance++;
+
+        }
+
+        if(flag){
+            document.write("Your are losser Mofiz Yousuf <br>")
+document.write("the guess no " + guesNumber)
+        }
+
+
+    </script>
+</body>
+</html>
