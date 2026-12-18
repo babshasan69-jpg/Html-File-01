@@ -1,0 +1,165 @@
+
+
+
+/* Review Background */
+.review-section {
+    background: #f8f9fa;
+    padding: 25px 0;
+    overflow: hidden;
+}
+
+/* Moving Track */
+.review-track {
+    display: flex;
+    width: max-content;
+    gap: 20px;
+    animation: scroll 35s linear infinite;
+}
+
+/* Review Card */
+.review-card {
+    width: 320px;
+    min-width: 320px;
+    background: hsl(150, 15%, 84%);
+    border: 1px solid #eeeeee;
+    border-radius: 25px;
+    padding: 20px;
+    box-shadow: 0 3px 15px rgba(0,0,0,0.07);
+}
+
+/* Star */
+.review-stars {
+    color: #ffc107;
+    font-size: 17px;
+}
+
+/* Animation */
+@keyframes scroll {
+    0% {
+        transform: translateX(0);
+    }
+    100% {
+        transform: translateX(-50%);
+    }
+}
+
+/* Pause on Hover */
+.review-wrapper:hover .review-track {
+    animation-play-state: paused;
+}
+
+/* Contact Button */
+
+.contact-btn {
+            position: fixed;
+            bottom: 20px;
+            right: 20px;
+            z-index: 9999;
+            border-radius: 30px;
+            padding: 12px 25px;
+            
+        }
+
+
+
+        /* Footer Bootstrap Design Start */
+
+         body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+        }
+
+        .footer-section {
+            background-color: #f2dfdc;
+            padding: 55px 0 35px;
+            color: #343434;
+        }
+
+        .footer-title {
+            font-size: 21px;
+            font-weight: 700;
+            color: #263746;
+            margin-bottom: 18px;
+        }
+
+        .footer-text {
+            font-size: 15px;
+            line-height: 1.8;
+            color: #626262;
+        }
+
+        .footer-link {
+            display: inline-block;
+            color: #626262;
+            text-decoration: none;
+            margin-bottom: 10px;
+            transition: 0.3s;
+        }
+
+        .footer-link:hover {
+            color: #b45c65;
+            padding-left: 5px;
+        }
+
+        .footer-link i {
+            color: #a85e68;
+            margin-right: 8px;
+        }
+
+        .footer-social {
+            display: flex;
+            gap: 12px;
+            margin-top: 20px;
+        }
+
+        .footer-social a {
+            width: 38px;
+            height: 38px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            border-radius: 50%;
+            background: #ffffff;
+            color: #a85e68;
+            text-decoration: none;
+            font-size: 18px;
+            transition: 0.3s;
+        }
+
+        .footer-social a:hover {
+            background: #a85e68;
+            color: #ffffff;
+            transform: translateY(-4px);
+        }
+
+        .footer-bottom {
+            background-color: #293744;
+            color: #ffffff;
+            padding: 16px 0;
+            font-size: 14px;
+        }
+
+        .footer-bottom a {
+            color: #f2dfdc;
+            text-decoration: none;
+        }
+
+        .footer-bottom a:hover {
+            color: #ffffff;
+        }
+
+        @media (max-width: 767px) {
+            .footer-section {
+                padding: 40px 20px 25px;
+            }
+
+            .footer-column {
+                margin-bottom: 30px;
+            }
+
+            .footer-title {
+                font-size: 19px;
+            }
+        }
+
+ 
