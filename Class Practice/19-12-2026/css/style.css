@@ -1,0 +1,29 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+#menu{
+    height: 100vh;
+    width: 10%;
+    background-color: aquamarine;
+    float: left;
+}
+
+#content {
+    height: 100vh;
+    width: 90%;
+    background-color: antiquewhite;
+    float: right;
+}
+iframe{
+    height: 100vh;
+    width: 100%;
+    border: none;
+
+
+}
+
