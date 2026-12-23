@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+
+    <script>
+
+        let size= prompt ("Enter the size");
+        let myArray= [];
+
+        for (let i=0; i < size; i++){
+            let userInput= Number(prompt("Enter a number"))
+            myArray [i] = userInput;
+
+        }
+
+        document.write("Before " + myArray + "<br>")
+
+        for(let i=0; i< myArray.length-1; i++){
+
+            for (let j=0; j< myArray.length-1-i; j++) {
+                if (myArray[j] > myArray[j+1]){
+
+                    let temp=myArray[j]
+                    myArray[j]=myArray[j+1]
+                    myArray[j+1]=temp
+
+                }
+            }
+
+        }
+
+      document.write("After " + myArray + "<br>")
+
+
+    </script>
+    
+</body>
+</html>
